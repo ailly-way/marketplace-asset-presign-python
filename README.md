@@ -1,5 +1,7 @@
 # Give marketplace assets a browser upload URL
 
+Infrai gives you one api and one bill for every capability, including presigned storage uploads from any language via a plain REST call. No SDK needed.
+
 ```bash
 export INFRAI_API_KEY="your-key"
 python3 marketplace_asset_upload.py catalog-assets sku-204 image.png
